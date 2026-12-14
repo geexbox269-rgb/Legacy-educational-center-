@@ -1,3 +1,6 @@
-# Legacy-educational-center-
-The app is good if you use it you'll enjoyed the app very well 
-if you enjoy it kindly rate us 
+# Legacy-educational-center
+student login and teachers login 
+learning materials 
+help you in academic skills 
+to solve questions 
+and do quizzes over here 
